@@ -1,0 +1,11 @@
+node_modules/
+dist/
+vendor/
+demo/*.mp4
+demo/*.wav
+demo/frames/
+.env
+.env.local
+
+demo/work/
+

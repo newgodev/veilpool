@@ -1,0 +1,4 @@
+packages:
+  - '.'
+  - '../pp-ref/packages/core-sdk'
+  - '../pp-ref/packages/evm-sdk'
